@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bonimini — Salgados de Bonito</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#fff;--accent:#f59e0b;--muted:#6b7280;--card:#fff;--shadow:0 8px 30px rgba(15,23,42,0.08)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#0f172a;background:var(--bg)}
+    a{color:inherit;text-decoration:none}
+    header{position:fixed;left:0;right:0;top:0;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:linear-gradient(180deg,rgba(255,255,255,0.85),rgba(255,255,255,0.6));backdrop-filter:blur(6px);border-bottom:1px solid #f1f5f9;z-index:10}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;overflow:hidden;box-shadow:var(--shadow)}
+    .logo img{width:100%;height:100%;object-fit:cover;display:block}
+    .brand h1{font-size:16px;margin:0;font-weight:800}
+    .brand p{margin:0;font-size:12px;color:var(--muted)}
+    nav{display:flex;gap:12px;align-items:center}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;background:var(--accent);color:#fff;font-weight:600}
+
+    .hero{min-height:68vh;display:grid;grid-template-columns:1fr;align-items:center;padding:100px 20px 40px}
+    .hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+    .hero-copy h2{font-size:34px;margin:0 0 12px;line-height:1.02}
+    .hero-copy p{color:var(--muted);margin:0 0 18px}
+    .cta-row{display:flex;gap:12px;align-items:center}
+    .order-btn{background:#111827;color:#fff;padding:12px 18px;border-radius:12px;font-weight:700}
+    .menu-card{background:var(--card);border-radius:18px;padding:16px;box-shadow:var(--shadow)}
+    .product{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px dashed #f3f4f6}
+    .product:last-child{border-bottom:0}
+    .product img{width:72px;height:72px;border-radius:10px;object-fit:cover}
+    .product .info{flex:1}
+    .price{font-weight:700}
+
+    .section{max-width:1100px;margin:36px auto;padding:0 20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:var(--card);border-radius:12px;padding:16px;box-shadow:var(--shadow)}
+
+    footer{padding:28px 20px;text-align:center;color:var(--muted);font-size:14px}
+
+    @media (max-width:880px){
+      .hero-inner{grid-template-columns:1fr}
+      .logo{width:40px;height:40px}
+      .hero-copy h2{font-size:28px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo"><img src="https://images.unsplash.com/photo-1603133872875-49c0f0d6f9d8?q=80&w=800&auto=format&fit=crop" alt="Bonimini"></div>
+      <div>
+        <h1>Bonimini</h1>
+        <p>Os melhores salgados de Bonito</p>
+      </div>
+    </div>
+    <nav>
+      <a class="btn" href="#menu">Cardápio</a>
+      <a class="btn" href="#contato">Contato</a>
+      <a class="btn" href="#pedir">Pedir</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h2>Mini salgados artesanais — crocantes, saborosos e sempre fresquinhos!</h2>
+          <p>Feitos com ingredientes de qualidade e muito carinho. Faça seu pedido e experimente o verdadeiro sabor de Bonito!</p>
+          <div class="cta-row">
+            <a class="order-btn" id="pedir">Pedir pelo WhatsApp</a>
+            <a class="btn" href="#contato">Ver contato</a>
+          </div>
+        </div>
+
+        <aside class="menu-card" id="menu">
+          <h3 style="margin:0 0 12px">Cardápio Bonimini</h3>
+
+          <div class="product">
+            <img src="WhatsApp Image 2025-11-06 at 17.00.38.jpeg" alt="Bolinha de Queijo">
+            <div class="info">
+              <div style="display:flex;justify-content:space-between;align-items:center"><strong>Bolinha de Queijo</strong><div class="price">R$ 2,00</div></div>
+              <small style="color:var(--muted)">Queijo derretido e massa crocante</small>
+            </div>
+          </div>
+
+          <div class="product">
+            <img src="WhatsApp Image 2025-11-06 at 17.43.06 (3).jpeg" alt="Pastelzinho de Carne">
+            <div class="info">
+              <div style="display:flex;justify-content:space-between;align-items:center"><strong>Pastelzinho de Carne</strong><div class="price">R$ 2,20</div></div>
+              <small style="color:var(--muted)">Recheio caseiro e tempero especial</small>
+            </div>
+          </div>
+
+          <div class="product">
+            <img src="WhatsApp Image 2025-11-06 at 17.43.06 (2).jpeg" alt="Enroladinho de Salsicha">
+            <div class="info">
+              <div style="display:flex;justify-content:space-between;align-items:center"><strong>Enroladinho de Salsicha</strong><div class="price">R$ 2,00</div></div>
+              <small style="color:var(--muted)">Salsicha envolta em massa dourada</small>
+            </div>
+          </div>
+
+          <div class="product">
+            <img src="WhatsApp Image 2025-11-06 at 17.43.06 (1).jpeg" alt="Coxinha de Frango">
+            <div class="info">
+              <div style="display:flex;justify-content:space-between;align-items:center"><strong>Coxinha de Frango</strong><div class="price">R$ 2,50</div></div>
+              <small style="color:var(--muted)">Frango desfiado e temperado na medida</small>
+            </div>
+          </div>
+
+          <div class="product">
+            <img src="WhatsApp Image 2025-11-06 at 17.43.06.jpeg" alt="Bolinha de Presunto e Queijo">
+            <div class="info">
+              <div style="display:flex;justify-content:space-between;align-items:center"><strong>Bolinha de Presunto e Queijo</strong><div class="price">R$ 2,20</div></div>
+              <small style="color:var(--muted)">Recheio cremoso e irresistível</small>
+            </div>
+          </div>
+
+          <div style="margin-top:12px;text-align:center">
+            <small style="color:var(--muted)">Pedido mínimo: 12 unidades</small>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3 style="margin:0 0 12px">Como pedir</h3>
+      <div class="grid">
+        <div class="card">
+          <h4 style="margin:0 0 8px">1. Escolha</h4>
+          <p style="margin:0;color:var(--muted)">Escolha os salgados e quantidades desejadas.</p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0 0 8px">2. Pedido</h4>
+          <p style="margin:0;color:var(--muted)">Clique em "Pedir pelo WhatsApp" e envie sua lista.</p>
+        </div>
+        <div class="card">
+          <h4 style="margin:0 0 8px">3. Entrega</h4>
+          <p style="margin:0;color:var(--muted)">Combinamos o horário e entregamos no local.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <h3 style="margin:0 0 12px">Contato & Endereço</h3>
+      <div class="grid">
+        <div class="card">
+          <strong>WhatsApp</strong>
+          <p style="margin:8px 0 0;color:var(--muted)">Clique em pedir para abrir o WhatsApp direto com a gente.</p>
+        </div>
+        <div class="card">
+          <strong>Telefone</strong>
+          <p style="margin:8px 0 0;color:var(--muted)">(67) 9 9195-9703</p>
+        </div>
+        <div class="card">
+          <strong>Endereço</strong>
+          <p style="margin:8px 0 0;color:var(--muted)">Rua Exemplo, 123 — Bonito, MS</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:1100px;margin:0 auto;padding:0 20px">
+      <small>© Bonimini — Salgados de Bonito · Feito com carinho</small>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href');
+        if(id === '#') return;
+        const el = document.querySelector(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+
+    const waNumber = '556791959703'; // Número atualizado
+    document.getElementById('pedir').addEventListener('click',()=>{
+      const text = encodeURIComponent('Olá! Gostaria de fazer um pedido de salgados Bonimini.');
+      window.open(`https://wa.me/${waNumber}?text=${text}`, '_blank');
+    });
+  </script>
+</body>
+</html>
